@@ -98,7 +98,7 @@ jobs:
           MEDIAGO_SOURCE
           tar -xJf /tmp/mediago-source.tar.xz -C MediaGo
       - name: Generate Android project
-        run: run: python3 MediaGo/setup_android.py && sed -i 's/thickness:1,height:1/thickness:1,space:1/' MediaGo/mediago_app/lib/main.dart
+        run: python3 MediaGo/setup_android.py && sed -i 's/thickness:1,height:1/thickness:1,space:1/' MediaGo/mediago_app/lib/main.dart
       - name: Run Flutter tests
         working-directory: MediaGo/mediago_app
         run: flutter test
